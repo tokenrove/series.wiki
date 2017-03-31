@@ -10,6 +10,8 @@ Be sure to read the included [s-doc.txt](https://github.com/tokenrove/series/blo
 
 There is a nice article on Series on http://malisper.me/2016/04/13/loops-in-lisp-part-4-series/
 
+> An alternative solution that makes functional programming just as fast as imperative programming is provided by the Series library. Series lets you write your program in a functional style without any runtime penalty at all!
+
 # Related projects
 
 [Taps](https://github.com/mikelevins/taps) aims at offering conveniences for working with Series (`any`, `contains?`, `drop`, `filter`, `take`, `tails[-by]`,…).
