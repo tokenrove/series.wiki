@@ -10,3 +10,6 @@ Be sure to read the included [s-doc.txt](https://github.com/tokenrove/series/blo
 
 There is a nice article on Series on http://malisper.me/2016/04/13/loops-in-lisp-part-4-series/
 
+# Related projects
+
+[Taps](https://github.com/mikelevins/taps) aims at offering conveniences for working with Series (`any`, `contains?`, `drop`, `filter`, `take`, `tails[-by]`,…).
