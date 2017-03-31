@@ -8,6 +8,8 @@ Be sure to read the included [s-doc.txt](https://github.com/tokenrove/series/blo
 
 # Books
 
+This library first appeared in Guy Steele's [Common Lisp, the language (Appendix A)](https://www.cs.cmu.edu/Groups/AI/html/cltl/cltl2.html).
+
 Nice explanations on Series can be found in [Common Lisp recipes - problem solution approach](http://weitz.de/cl-recipes/) by Edmund Weitz (chap. 7-15, p.200).
 
 # Articles
