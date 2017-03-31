@@ -4,6 +4,8 @@ Welcome to the series wiki!
 
 The links on sourceforge are broken (as of writing). We can find up to date links to the project git repo and papers [on cliki](http://www.cliki.net/Series). The end user documentation is then [AIM-1082](ftp://publications.ai.mit.edu/ai-publications/pdf/AIM-1082.pdf), an MIT paper published on december, 1989.
 
+Be sure to read the included [s-doc.txt](https://github.com/tokenrove/series/blob/master/s-doc.txt).
+
 # Articles
 
 There is a nice article on Series on http://malisper.me/2016/04/13/loops-in-lisp-part-4-series/
