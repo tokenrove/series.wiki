@@ -6,6 +6,10 @@ The links on sourceforge are broken (as of writing). We can find up to date link
 
 Be sure to read the included [s-doc.txt](https://github.com/tokenrove/series/blob/master/s-doc.txt).
 
+# Books
+
+Nice explanations on Series can be found in [Common Lisp recipes - problem solution approach](http://weitz.de/cl-recipes/) by Edmund Weitz (chap. 7-15, p.200).
+
 # Articles
 
 There is a nice article on Series on http://malisper.me/2016/04/13/loops-in-lisp-part-4-series/
