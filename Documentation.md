@@ -6,6 +6,8 @@ The links on sourceforge are broken (as of writing). We can find up to date link
 
 Be sure to read the included [s-doc.txt](https://github.com/tokenrove/series/blob/master/s-doc.txt).
 
+Note: we started an experiment to document Series' api with [Codex](https://commondoc.github.io/codex/docs/tutorial.html): see [here](https://github.com/vindarel/series/tree/codex-doc/docs).
+
 # Books
 
 This library first appeared in Guy Steele's [Common Lisp, the language (Appendix A)](https://www.cs.cmu.edu/Groups/AI/html/cltl/clm/node347.html).
