@@ -9,3 +9,7 @@ In case you wondered, Series is in Quicklisp:
 
     (ql:quickload :series)
     (in-package :series)
+
+### Articles and resources
+
+* https://fourier.github.io/lisp/2017/12/17/series.html
