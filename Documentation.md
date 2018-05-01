@@ -22,6 +22,8 @@ There is a nice article on Series on http://malisper.me/2016/04/13/loops-in-lisp
 
 > An alternative solution that makes functional programming just as fast as imperative programming is provided by the Series library. Series lets you write your program in a functional style without any runtime penalty at all!
 
+https://fourier.github.io/lisp/2017/12/17/series.html
+
 # Related projects
 
 [Taps](https://github.com/mikelevins/taps) aims at offering conveniences for working with Series (`any`, `contains?`, `drop`, `filter`, `take`, `tails[-by]`,…).
