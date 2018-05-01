@@ -27,3 +27,4 @@ https://fourier.github.io/lisp/2017/12/17/series.html
 # Related projects
 
 [Taps](https://github.com/mikelevins/taps) aims at offering conveniences for working with Series (`any`, `contains?`, `drop`, `filter`, `take`, `tails[-by]`,…).
+[Folio2](https://github.com/mikelevins/folio2) integrates Series and FSet (the functional data structures).
