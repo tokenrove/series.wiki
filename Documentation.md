@@ -18,6 +18,8 @@ Nice explanations on Series can be found in [Common Lisp recipes - problem solut
 
 # Articles
 
+The Common Lisp Cookbook's page on [loop, iteration and mapping](https://lispcookbook.github.io/cl-cookbook/iteration.html) illustrates all its examples also with Series.
+
 There is a nice article on Series on http://malisper.me/2016/04/13/loops-in-lisp-part-4-series/
 
 > An alternative solution that makes functional programming just as fast as imperative programming is provided by the Series library. Series lets you write your program in a functional style without any runtime penalty at all!
